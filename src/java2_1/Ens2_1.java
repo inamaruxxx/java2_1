@@ -1,0 +1,17 @@
+package java2_1;
+/*
+No:学籍番号
+Name:稲垣　晴琉
+*/
+
+public class Ens2_1 {
+
+	public static void main(String[] args) {
+
+		System.out.println("計算結果を確認します");
+		//System.out.println("計算結果は"+(5*3-18/6));
+		System.out.println("計算式：5×3-18÷6");
+		System.out.println("０より小さくなりませんでした");
+	}
+
+}
